@@ -22,7 +22,7 @@
 ## What I did
 
 1. **Data preparation.** Reshaped the IBGE spreadsheet with pandas, including automatic checks ([`src/prepare_data.py`](src/prepare_data.py)).
-2. **Estimation in SQL.** For each state, year and age group, I multiplied the population by the prevalence (`JOIN`, `GROUP BY`, `CASE WHEN`).
+2. **Estimation in SQL.** For each state, year and age group, I multiplied the population by the prevalence (`JOIN`, `GROUP BY`, `CASE WHEN`). The queries are in the [`sql/`](sql/) folder.
 3. **Validation.** Compared my estimates with the three totals published in the official report.
 4. **Comparison with hospital data.** Checked whether hospital records show the size of the problem.
 5. **Scenario.** Compared constant prevalence with an illustrative 10% reduction.
@@ -66,6 +66,7 @@ jupyter notebook analysis.ipynb
 ├── data/processed/    Tidy tables created by src/prepare_data.py
 ├── notebooks/         The full analysis, step by step
 ├── reports/figures/   Charts
+├── sql/               SQL queries, read and run by the notebook
 └── src/               Data preparation script
 ```
 
